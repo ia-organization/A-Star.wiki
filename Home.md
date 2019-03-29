@@ -8,10 +8,10 @@ Comparando o A* com o algoritmo de Dijkstra, é percebido que a diferença está
 Uma desvantagem em se utilizar este algoritmo são as limitações da computação quando se trata de uma busca em que se tem muitos nós, isto é, problemas de larga escala. Além do tempo de processamento, existe o problema da capacidade de armazenamento, visto que o algoritmo armazena os nós visitados
 
 # Explanação
+A seguir, uma breve explicação de como funciona o algoritmo.
+
+Aqui é criada a classe Node que irá representar os nós que possuem sua posição no mapa além dos custos _f_, _g_ e _h_: 
 `class Node:
-    """
-    A node class for A* Pathfinding
-    """
 
     def __init__(self, parent=None, position=None):
         self.parent = parent
@@ -23,3 +23,13 @@ Uma desvantagem em se utilizar este algoritmo são as limitações da computaç�
 
     def __eq__(self, other):
         return self.position == other.position`
+
+Esta função é utilizada para montar a lista de nós que compõem o melhor caminho encontrado pelo A*:
+
+`def return_path(current_node):
+    path = []
+    current = current_node
+    while current is not None:
+        path.append(current.position)
+        current = current.parent
+    return path[::-1]  # Return reversed path`
