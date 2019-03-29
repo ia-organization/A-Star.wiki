@@ -158,3 +158,6 @@ No _main_ passamos o grid com 0 representando posições vazias e 1 representand
 # Execução
 Para a execução do algoritmo só é necessário invocar o interpretador python passando o arquivo astar.py como parâmetro de execução.
 ![Execução do algoritmo](https://github.com/ia-organization/A-Star/blob/master/astar.JPG)
+
+# Referencia
+![Codigo](https://medium.com/@nicholas.w.swift/easy-a-star-pathfinding-7e6689c7f7b2)
