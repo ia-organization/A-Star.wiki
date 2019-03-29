@@ -154,3 +154,7 @@ No _main_ passamos o grid com 0 representando posições vazias e 1 representand
 
 	if __name__ == '__main__':
 		main()
+
+# Execução
+Para a execução do algoritmo só é necessário invocar o interpretador python passando o arquivo astar.py como parâmetro de execução.
+![Execução do algoritmo](https://github.com/ia-organization/A-Star/blob/master/astar.JPG)
