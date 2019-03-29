@@ -160,4 +160,4 @@ Para a execução do algoritmo só é necessário invocar o interpretador python
 ![Execução do algoritmo](https://github.com/ia-organization/A-Star/blob/master/astar.JPG)
 
 # Referencia
-![Codigo](https://medium.com/@nicholas.w.swift/easy-a-star-pathfinding-7e6689c7f7b2)
+[Código fonte](https://medium.com/@nicholas.w.swift/easy-a-star-pathfinding-7e6689c7f7b2)
