@@ -8,11 +8,7 @@ Comparando o A* com o algoritmo de Dijkstra, é percebido que a diferença está
 Uma desvantagem em se utilizar este algoritmo são as limitações da computação quando se trata de uma busca em que se tem muitos nós, isto é, problemas de larga escala. Além do tempo de processamento, existe o problema da capacidade de armazenamento, visto que o algoritmo armazena os nós visitados
 
 # Código
-`# Credit for this: Nicholas Swift
-# as found at https://medium.com/@nicholas.w.swift/easy-a-star-pathfinding-7e6689c7f7b2
-from warnings import warn
-
-class Node:
+`class Node:
     """
     A node class for A* Pathfinding
     """
