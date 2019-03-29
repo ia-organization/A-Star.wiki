@@ -11,6 +11,7 @@ Uma desvantagem em se utilizar este algoritmo são as limitações da computaç�
 A seguir, uma breve explicação de como funciona o algoritmo.
 
 Aqui é criada a classe Node que irá representar os nós que possuem sua posição no mapa além dos custos _f_, _g_ e _h_: 
+`    
 `class Node:
 
     def __init__(self, parent=None, position=None):
@@ -26,10 +27,11 @@ Aqui é criada a classe Node que irá representar os nós que possuem sua posiç
 
 Esta função é utilizada para montar a lista de nós que compõem o melhor caminho encontrado pelo A*:
 
-`def return_path(current_node):
-    path = []
-    current = current_node
-    while current is not None:
-        path.append(current.position)
-        current = current.parent
-    return path[::-1]  # Return reversed path`
+`    def return_path(current_node):
+
+        path = []
+        current = current_node
+        while current is not None:
+            path.append(current.position)
+            current = current.parent
+        return path[::-1]`
